@@ -5,11 +5,14 @@
 
 set -e
 
-export NVIM_VERSION="v0.11.4"
+export NVIM_VERSION="v0.12.4"
 export NODE_VERSION="24"
-export PYTHON_VERSION="3.13.8"
-export GO_VERSION="1.21.3"
+export PYTHON_VERSION="3.14.7"
+# Release date tag of the python-build-standalone build that ships PYTHON_VERSION.
+export PYTHON_BUILD_DATE="20260814"
+export GO_VERSION="1.26.6"
 export RUST_DEFAULT_TOOLCHAIN="stable"
+export NVM_VERSION="v0.40.7"
 
 export INSTALL_DIR="$HOME/.local"
 export BIN_DIR="$INSTALL_DIR/bin"
